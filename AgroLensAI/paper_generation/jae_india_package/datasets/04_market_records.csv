@@ -1,0 +1,7 @@
+﻿record_id,crop,location,http_status,latency_ms,cached,spot_price_inr_qtl,msp_benchmark_inr_qtl,msp_gap_inr_qtl,price_trend,recommended_action
+MKT-01,Wheat,"Karnal, Haryana",200,15.77,True,2705,2425,280,,
+MKT-02,Paddy,"Kurukshetra, Haryana",200,3625.99,False,2705,2425,280,,
+MKT-03,Cotton,"Rajkot, Gujarat",200,2781.91,False,7003,7521,-518,,
+MKT-04,Onion,"Nashik, Maharashtra",200,3787.85,False,1774,,,,
+MKT-05,Tomato,"Kolar, Karnataka",200,3160.68,False,1650,,,,
+MKT-06,Wheat,"Karnal, Haryana",200,9.84,True,2705,2425,280,,

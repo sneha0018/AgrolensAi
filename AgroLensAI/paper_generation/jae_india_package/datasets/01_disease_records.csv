@@ -1,0 +1,7 @@
+﻿record_id,sample_name,crop_hint,location,image_bytes,http_status,latency_ms,is_plant,is_healthy,predicted_diagnosis,pathogen_type,confidence,verification_score,false_info_detected,cibrc_compliance,chemical_molecule,knapsack_dose,phi_days
+DIS-01,diseased_tomato_blight.png,Tomato,"Bengaluru, Karnataka",6473,200,3375.32,False,False,Non-Plant Subject Detected,Non-Plant,0,0,True,True,None,None,N/A
+DIS-02,healthy_wheat_leaf.png,Wheat,"Ludhiana, Punjab",4689,200,2248.15,False,False,Non-Plant Subject Detected,Non-Plant,0,0,True,True,None,None,N/A
+DIS-03,rust_leaf_pustules.png,Wheat,"Karnal, Haryana",6942,200,2963.11,False,False,Non-Plant Subject Detected,Non-Plant,0,0,True,True,None,None,N/A
+DIS-04,non_plant_object.png,Auto-detect,"Pune, Maharashtra",1477,200,2750.26,False,False,Non-Plant Subject Detected,Non-Plant,0,0,True,True,None,None,N/A
+DIS-05,synthetic_1x1_pixel.png,Wheat,"Raichur, Karnataka",70,200,20.53,False,False,Non-Plant Subject Detected (Image Too Small or Synthetic),Non-Plant,0,0,True,True,None,None,N/A
+DIS-06,corrupt_short_payload.png,Rice,"Cuttack, Odisha",58,200,2.58,False,False,Non-Plant Subject Detected (Image Too Small or Synthetic),Non-Plant,0,0,True,True,None,None,N/A

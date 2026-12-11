@@ -1,0 +1,206 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><style>
+  @page {
+    size: A4;
+    margin: 16mm 18mm 16mm 18mm;
+  }
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  body {
+    font-family: 'Times New Roman', Georgia, serif;
+    font-size: 9.8pt;
+    line-height: 1.44;
+    color: #111827;
+    margin: 0;
+    padding: 0;
+    text-align: justify;
+  }
+  .masthead {
+    border-top: 2.5px solid #064e3b;
+    border-bottom: 1.5px solid #064e3b;
+    padding: 10px 0 9px 0;
+    margin-bottom: 12px;
+  }
+  .masthead-kicker {
+    font-size: 8.2pt;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #065f46;
+    text-align: center;
+  }
+  .masthead-title {
+    font-size: 14pt;
+    font-weight: 700;
+    color: #0f172a;
+    text-align: center;
+    margin: 4px 0 3px 0;
+    line-height: 1.24;
+  }
+  .masthead-sub {
+    font-size: 9pt;
+    color: #475569;
+    text-align: center;
+  }
+  .meta-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    padding: 7px 9px;
+    margin-bottom: 12px;
+    font-size: 8.2pt;
+  }
+  .meta-item strong { display: block; color: #475569; font-size: 7.2pt; text-transform: uppercase; }
+  .meta-item span { color: #0f172a; font-weight: 700; }
+  h2 {
+    font-size: 11.2pt;
+    font-weight: 700;
+    color: #064e3b;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 3px;
+    margin: 13px 0 6px 0;
+    text-transform: uppercase;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 10pt;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 9px 0 4px 0;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 6px 0; }
+  ul { margin: 0 0 6px 0; padding-left: 18px; }
+  li { margin-bottom: 3px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 6px 0 10px 0;
+    font-size: 8.0pt;
+    line-height: 1.32;
+  }
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 4px 5px;
+    vertical-align: top;
+    text-align: left;
+  }
+  th {
+    background: #ecfdf5;
+    color: #064e3b;
+    font-weight: 700;
+  }
+  tr:nth-child(even) td { background: #f8fafc; }
+  tr { page-break-inside: avoid; }
+  .badge-pass {
+    background: #dcfce7; color: #166534; font-weight: 700;
+    padding: 1px 5px; border-radius: 3px; font-size: 7.4pt; display: inline-block;
+  }
+  .badge-warn {
+    background: #fef3c7; color: #92400e; font-weight: 700;
+    padding: 1px 5px; border-radius: 3px; font-size: 7.4pt; display: inline-block;
+  }
+  .callout {
+    background: #f0fdf4;
+    border-left: 3.5px solid #059669;
+    padding: 7px 10px;
+    margin: 7px 0;
+    font-size: 8.8pt;
+    page-break-inside: avoid;
+  }
+  .log-box {
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: 'Courier New', monospace;
+    font-size: 7.4pt;
+    line-height: 1.34;
+    padding: 8px 10px;
+    border-radius: 4px;
+    white-space: pre-wrap;
+    margin: 6px 0 10px 0;
+    page-break-inside: avoid;
+  }
+  .fig-card {
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 7px 9px;
+    margin: 6px 0 9px 0;
+    background: #ffffff;
+    page-break-inside: avoid;
+  }
+  .fig-card img {
+    max-height: 96mm;
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 3px;
+    display: block;
+  }
+  .fig-cap {
+    margin-top: 6px;
+    font-size: 8.6pt;
+    color: #1e293b;
+    text-align: justify;
+  }
+  .page-break { page-break-before: always; }
+</style></head><body>
+    <div class="masthead">
+      <div class="masthead-kicker">Journal of Agricultural Engineering (India) · Supporting Verification Document 02</div>
+      <div class="masthead-title">Actual Experimental Dataset and Prediction Records</div>
+      <div class="masthead-sub">Complete Unmodified Input–Output Traces Captured from Live AgroLensAI Runtime · 2026-12-07T07:18:47.258789+00:00</div>
+    </div>
+
+    <div class="callout">
+      <strong>Machine-Readable CSV Companion Archive:</strong> Every row tabulated below was written programmatically during live server execution into <code>JAE_02_Experimental_Dataset_and_Prediction_Records.csv</code> and domain sub-tables inside <code>datasets/</code>.<br/>
+      <strong>Master CSV SHA-256 Digest:</strong> <code>7c16f2b93612ffee6cac8896e13919ecc3a764a5a8f6af5f6ae73963884f818f</code>
+    </div>
+
+    <h2>Table 1. Foliar Phytopathology &amp; Botanical Authenticity Dataset (DIS-01 to DIS-06)</h2>
+    <table>
+      <tr><th>ID</th><th>Image Specimen</th><th>Crop</th><th>Size</th><th>HTTP</th><th>ms</th><th>isPlant</th><th>Predicted Diagnosis</th><th>Conf.</th><th>Blocked</th></tr>
+      <tr><td>DIS-01</td><td>diseased_tomato_blight.png</td><td>Tomato</td><td>6473 B</td><td>200</td><td>3375.32</td><td>False</td><td>Non-Plant Subject Detected</td><td>0</td><td>True</td></tr><tr><td>DIS-02</td><td>healthy_wheat_leaf.png</td><td>Wheat</td><td>4689 B</td><td>200</td><td>2248.15</td><td>False</td><td>Non-Plant Subject Detected</td><td>0</td><td>True</td></tr><tr><td>DIS-03</td><td>rust_leaf_pustules.png</td><td>Wheat</td><td>6942 B</td><td>200</td><td>2963.11</td><td>False</td><td>Non-Plant Subject Detected</td><td>0</td><td>True</td></tr><tr><td>DIS-04</td><td>non_plant_object.png</td><td>Auto-detect</td><td>1477 B</td><td>200</td><td>2750.26</td><td>False</td><td>Non-Plant Subject Detected</td><td>0</td><td>True</td></tr><tr><td>DIS-05</td><td>synthetic_1x1_pixel.png</td><td>Wheat</td><td>70 B</td><td>200</td><td>20.53</td><td>False</td><td>Non-Plant Subject Detected (Image Too Small or Synthetic)</td><td>0</td><td>True</td></tr><tr><td>DIS-06</td><td>corrupt_short_payload.png</td><td>Rice</td><td>58 B</td><td>200</td><td>2.58</td><td>False</td><td>Non-Plant Subject Detected (Image Too Small or Synthetic)</td><td>0</td><td>True</td></tr>
+    </table>
+
+    <h2>Table 2. ICAR Soil Health Card (SHC) Chemical Profiles &amp; Predictions (SOIL-01 to SOIL-08)</h2>
+    <table>
+      <tr><th>ID</th><th>Location</th><th>Crop</th><th>Soil Texture</th><th>pH</th><th>Nitrogen</th><th>Phosphorus</th><th>HTTP</th><th>ms</th><th>Score</th><th>Predicted pH Class</th></tr>
+      <tr><td>SOIL-01</td><td>Coorg, Karnataka</td><td>Coffee / Tomato</td><td>Acidic Laterite</td><td>4.5</td><td>Low (160 kg/ha)</td><td>Low (10 kg/ha)</td><td>200</td><td>6.88</td><td>78/100</td><td>Strongly Acidic (&lt;5.5)</td></tr><tr><td>SOIL-02</td><td>Kochi, Kerala</td><td>Rice / Paddy</td><td>Lateritic Clay Loam</td><td>4.8</td><td>Medium (240 kg/ha)</td><td>Low (14 kg/ha)</td><td>200</td><td>3.01</td><td>78/100</td><td>Strongly Acidic (&lt;5.5)</td></tr><tr><td>SOIL-03</td><td>Bengaluru, Karnataka</td><td>Tomato</td><td>Red Sandy Loam</td><td>5.8</td><td>Low (185 kg/ha)</td><td>Medium (28 kg/ha)</td><td>200</td><td>2.05</td><td>78/100</td><td>Moderately Acidic (5.5-6.5)</td></tr><tr><td>SOIL-04</td><td>Karnal, Haryana</td><td>Wheat</td><td>Alluvial Loam</td><td>6.8</td><td>Medium (310 kg/ha)</td><td>Medium (24 kg/ha)</td><td>200</td><td>26.02</td><td>78/100</td><td>Neutral / Optimal (6.5-7.5)</td></tr><tr><td>SOIL-05</td><td>Ludhiana, Punjab</td><td>Wheat</td><td>Alluvial Clay Loam</td><td>7.2</td><td>Medium (305 kg/ha)</td><td>Low (18 kg/ha)</td><td>200</td><td>4.17</td><td>78/100</td><td>Neutral / Optimal (6.5-7.5)</td></tr><tr><td>SOIL-06</td><td>Akola, Maharashtra</td><td>Cotton</td><td>Deep Black Cotton</td><td>7.9</td><td>Low (195 kg/ha)</td><td>Low (12 kg/ha)</td><td>200</td><td>3.08</td><td>78/100</td><td>Moderately Alkaline (7.5-8.5)</td></tr><tr><td>SOIL-07</td><td>Hisar, Haryana</td><td>Wheat</td><td>Sodic Clay Loam</td><td>8.9</td><td>Low (150 kg/ha)</td><td>Low (11 kg/ha)</td><td>200</td><td>2.39</td><td>78/100</td><td>Strongly Alkaline / Sodic (&gt;8.5)</td></tr><tr><td>SOIL-08</td><td>Sangrur, Punjab</td><td>Paddy</td><td>Strongly Alkaline Sodic</td><td>9.2</td><td>Low (140 kg/ha)</td><td>Low (9 kg/ha)</td><td>200</td><td>19.96</td><td>78/100</td><td>Strongly Alkaline / Sodic (&gt;8.5)</td></tr>
+    </table>
+
+    <div class="page-break"></div>
+
+    <h2>Table 3. Multi-Factor Crop Yield Forecasting Input &amp; Output Records (YLD-01 to YLD-08)</h2>
+    <table>
+      <tr><th>ID</th><th>Crop</th><th>District / State</th><th>Area</th><th>Irrigation Regime</th><th>Sowing Window</th><th>Latency</th><th>Predicted Yield / Acre</th></tr>
+      <tr><td>YLD-01</td><td>Wheat</td><td>Ludhiana, Punjab</td><td>2 ac</td><td>Assured Tubewell / Canal</td><td>Timely Sown</td><td>27.02 ms</td><td><strong>20.0 – 22.0 Quintals / Acre</strong></td></tr><tr><td>YLD-02</td><td>Wheat</td><td>Ludhiana, Punjab</td><td>2 ac</td><td>Rainfed / Dryland</td><td>Late Sown</td><td>4202.53 ms</td><td><strong>7.0 – 9.0 Quintals / Acre</strong></td></tr><tr><td>YLD-03</td><td>Paddy</td><td>Karnal, Haryana</td><td>2.5 ac</td><td>Assured Tubewell / Canal</td><td>Timely Sown</td><td>3565.91 ms</td><td><strong>18.0 – 22.5 Quintals / Acre</strong></td></tr><tr><td>YLD-04</td><td>Paddy</td><td>Karnal, Haryana</td><td>2.5 ac</td><td>Rainfed / Dryland</td><td>Late Sown</td><td>3585.17 ms</td><td><strong>6.0 – 7.8 Quintals / Acre</strong></td></tr><tr><td>YLD-05</td><td>Cotton</td><td>Rajkot, Gujarat</td><td>3 ac</td><td>Drip / Micro-Irrigation</td><td>Timely Sown</td><td>5012.24 ms</td><td><strong>10.0 – 12.5 Quintals / Acre</strong></td></tr><tr><td>YLD-06</td><td>Cotton</td><td>Rajkot, Gujarat</td><td>3 ac</td><td>Rainfed / Dryland</td><td>Timely Sown</td><td>3989.75 ms</td><td><strong>4.5 Quintals / Acre</strong></td></tr><tr><td>YLD-07</td><td>Maize</td><td>Begusarai, Bihar</td><td>1.5 ac</td><td>Assured Tubewell / Canal</td><td>Timely Sown</td><td>6256.85 ms</td><td><strong>26.3 Quintals / Acre</strong></td></tr><tr><td>YLD-08</td><td>Soybean</td><td>Indore, Madhya Pradesh</td><td>2 ac</td><td>Rainfed / Dryland</td><td>Timely Sown</td><td>5210.52 ms</td><td><strong>4.0 – 5.5 Quintals / Acre</strong></td></tr>
+    </table>
+
+    <h2>Table 4. APMC Mandi Commodity Spot vs. MSP Prediction Records (MKT-01 to MKT-06)</h2>
+    <table>
+      <tr><th>ID</th><th>Crop</th><th>Mandi Location</th><th>Cached</th><th>Latency</th><th>Spot Modal</th><th>CACP MSP</th><th>MSP Gap (&#8377;/Qtl)</th></tr>
+      <tr><td>MKT-01</td><td>Wheat</td><td>Karnal, Haryana</td><td>True</td><td>15.77 ms</td><td>&#8377;2705</td><td>&#8377;2425</td><td>280</td></tr><tr><td>MKT-02</td><td>Paddy</td><td>Kurukshetra, Haryana</td><td>False</td><td>3625.99 ms</td><td>&#8377;2705</td><td>&#8377;2425</td><td>280</td></tr><tr><td>MKT-03</td><td>Cotton</td><td>Rajkot, Gujarat</td><td>False</td><td>2781.91 ms</td><td>&#8377;7003</td><td>&#8377;7521</td><td>-518</td></tr><tr><td>MKT-04</td><td>Onion</td><td>Nashik, Maharashtra</td><td>False</td><td>3787.85 ms</td><td>&#8377;1774</td><td>Non-MSP</td><td>—</td></tr><tr><td>MKT-05</td><td>Tomato</td><td>Kolar, Karnataka</td><td>False</td><td>3160.68 ms</td><td>&#8377;1650</td><td>Non-MSP</td><td>—</td></tr><tr><td>MKT-06</td><td>Wheat</td><td>Karnal, Haryana</td><td>True</td><td>9.84 ms</td><td>&#8377;2705</td><td>&#8377;2425</td><td>280</td></tr>
+    </table>
+
+    <h2>Table 5. Agromet Weather Alerts &amp; 30m DEM Elevation Grid Records (GEO-01 to GEO-06)</h2>
+    <table>
+      <tr><th>ID</th><th>Subsystem</th><th>Test Location</th><th>Coordinates</th><th>Latency</th><th>Measured Reading / Range</th><th>Status / Relief</th></tr>
+      <tr><td>GEO-01</td><td>Meteorology</td><td>Jaisalmer, Rajasthan (Arid)</td><td>26.9157, 70.9083</td><td>18.01 ms</td><td>25.4 C</td><td>normal (relief=N/A)</td></tr><tr><td>GEO-02</td><td>Meteorology</td><td>Kochi, Kerala (Coastal Monsoon)</td><td>9.9312, 76.2673</td><td>9.98 ms</td><td>32 C</td><td>normal (relief=N/A)</td></tr><tr><td>GEO-03</td><td>Meteorology</td><td>Ludhiana, Punjab (IGP Plains)</td><td>30.901, 75.8573</td><td>4.77 ms</td><td>18.6 C</td><td>normal (relief=N/A)</td></tr><tr><td>GEO-04</td><td>Meteorology</td><td>Bengaluru, Karnataka (Plateau)</td><td>12.9716, 77.5946</td><td>22.13 ms</td><td>27.6 C</td><td>normal (relief=N/A)</td></tr><tr><td>GEO-05</td><td>DEM Topography</td><td>Bengaluru 9-pt Grid</td><td>12.9716, 77.5946</td><td>638.56 ms</td><td>902–917 m</td><td>elev-computed (relief=15)</td></tr><tr><td>GEO-06</td><td>DEM Topography</td><td>Coorg Sloped Terrace 9-pt Grid</td><td>12.3375, 75.8069</td><td>221.17 ms</td><td>884–920 m</td><td>elev-computed (relief=36)</td></tr>
+    </table>
+
+    <h2>Table 6. Zero-Trust Zod Schema Fault-Injection &amp; Rejection Records (BND-01 to BND-06)</h2>
+    <table>
+      <tr><th>ID</th><th>Target Endpoint</th><th>Out-of-Bounds / Malformed Input</th><th>Exp.</th><th>Act.</th><th>Latency</th><th>Sanitized Validator Message</th><th>Result</th></tr>
+      <tr><td>BND-01</td><td><code>/api/weather-alerts</code></td><td>Latitude &gt; 90 deg</td><td>400</td><td>400</td><td>17.29 ms</td><td>Invalid coordinates</td><td><span class='badge-pass'>PASS</span></td></tr><tr><td>BND-02</td><td><code>/api/weather-alerts</code></td><td>Longitude &gt; 180 deg</td><td>400</td><td>400</td><td>17.02 ms</td><td>Invalid coordinates</td><td><span class='badge-pass'>PASS</span></td></tr><tr><td>BND-03</td><td><code>/api/ai/soil-analyze</code></td><td>Soil pH &gt; 11.0</td><td>400</td><td>400</td><td>7.81 ms</td><td>Invalid soil inputs</td><td><span class='badge-pass'>PASS</span></td></tr><tr><td>BND-04</td><td><code>/api/ai/soil-analyze</code></td><td>Soil pH &lt; 3.0</td><td>400</td><td>400</td><td>5.73 ms</td><td>Invalid soil inputs</td><td><span class='badge-pass'>PASS</span></td></tr><tr><td>BND-05</td><td><code>/api/ai/yield-forecast</code></td><td>Negative land area</td><td>400</td><td>400</td><td>19.01 ms</td><td>Invalid yield forecast input</td><td><span class='badge-pass'>PASS</span></td></tr><tr><td>BND-06</td><td><code>/api/ai/disease-detect</code></td><td>Unsupported MIME image/bmp</td><td>400</td><td>400</td><td>7.08 ms</td><td>Invalid disease detection input</td><td><span class='badge-pass'>PASS</span></td></tr>
+    </table>
+
+    <h2>7. Dataset Schema &amp; Reproducibility Verification Notes</h2>
+    <p>
+      All experimental API calls targeted <code>http://localhost:3000</code> using strict <code>application/json</code> contracts defined in <code>server/validators.ts</code>. Companion CSV files are encoded in UTF-8 with BOM (<code>utf-8-sig</code>) so Microsoft Excel, R, and Python pandas open Indian Rupee (&#8377;) and degree (&deg;) symbols without character corruption. Re-running <code>run_jae_benchmark.py</code> deterministically reproduces the full dataset and recomputes the SHA-256 checksum.
+    </p>
+    </body></html>

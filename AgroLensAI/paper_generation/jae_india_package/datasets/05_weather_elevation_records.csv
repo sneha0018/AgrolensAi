@@ -1,0 +1,7 @@
+﻿record_id,subsystem,place,lat,lon,point_count,http_status,latency_ms,cached,temp_c,rain_48h_mm,risk_level,elevation_min_m,elevation_max_m,relief_m
+GEO-01,Meteorology,"Jaisalmer, Rajasthan (Arid)",26.9157,70.9083,1,200,18.01,True,25.4,0,normal,,,
+GEO-02,Meteorology,"Kochi, Kerala (Coastal Monsoon)",9.9312,76.2673,1,200,9.98,True,32,0.7,normal,,,
+GEO-03,Meteorology,"Ludhiana, Punjab (IGP Plains)",30.901,75.8573,1,200,4.77,True,18.6,0,normal,,,
+GEO-04,Meteorology,"Bengaluru, Karnataka (Plateau)",12.9716,77.5946,1,200,22.13,True,27.6,0,normal,,,
+GEO-05,DEM Topography,Bengaluru 9-pt Grid,12.9716,77.5946,9,200,638.56,False,,,elev-computed,902,917,15
+GEO-06,DEM Topography,Coorg Sloped Terrace 9-pt Grid,12.3375,75.8069,9,200,221.17,False,,,elev-computed,884,920,36

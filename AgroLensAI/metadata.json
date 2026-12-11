@@ -1,0 +1,12 @@
+{
+  "name": "AgroLensAI",
+  "description": "PROJECT ABSTRACT: AgroLensAI is a comprehensive Agritech ecosystem designed to solve information asymmetry in Indian agriculture. By leveraging a tri-layered AI architecture—Gemini 2.5 Flash for multimodal perception, Gemini 3 Pro for grounded economic reasoning, and Gemini Live API for vernacular interaction—the platform provides real-time, high-accuracy intelligence on crop health, market dynamics, and weather risks. This project report details the technological integration of Google Search grounding to provide verified Mandi data, ensuring a 20% projected increase in farmer profitability through data-driven decision making.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

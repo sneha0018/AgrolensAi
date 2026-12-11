@@ -1,0 +1,7 @@
+﻿record_id,endpoint,attack_or_fault_input,payload_json,expected_http,actual_http,latency_ms,error_msg,passed
+BND-01,/api/weather-alerts,Latitude > 90 deg,"{""lat"": 150.0, ""lon"": 77.0}",400,400,17.29,Invalid coordinates,True
+BND-02,/api/weather-alerts,Longitude > 180 deg,"{""lat"": 12.9, ""lon"": 220.0}",400,400,17.02,Invalid coordinates,True
+BND-03,/api/ai/soil-analyze,Soil pH > 11.0,"{""inputs"": {""ph"": 15.0}}",400,400,7.81,Invalid soil inputs,True
+BND-04,/api/ai/soil-analyze,Soil pH < 3.0,"{""inputs"": {""ph"": 1.2}}",400,400,5.73,Invalid soil inputs,True
+BND-05,/api/ai/yield-forecast,Negative land area,"{""crop"": ""Wheat"", ""landSize"": -3, ""soilType"": ""Loam""}",400,400,19.01,Invalid yield forecast input,True
+BND-06,/api/ai/disease-detect,Unsupported MIME image/bmp,"{""base64Image"": ""iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg=="", ""mimeType"": ""image/bmp""}",400,400,7.08,Invalid disease detection input,True

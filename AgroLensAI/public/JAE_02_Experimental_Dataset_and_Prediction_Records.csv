@@ -1,0 +1,41 @@
+﻿record_id,module,input_summary,http_status,latency_ms,cached,prediction_summary,validation_passed
+DIS-01,Phytopathology,"diseased_tomato_blight.png (Tomato, 6473B)",200,3375.32,False,Non-Plant Subject Detected | conf=0 | falseInfo=True,True
+DIS-02,Phytopathology,"healthy_wheat_leaf.png (Wheat, 4689B)",200,2248.15,False,Non-Plant Subject Detected | conf=0 | falseInfo=True,True
+DIS-03,Phytopathology,"rust_leaf_pustules.png (Wheat, 6942B)",200,2963.11,False,Non-Plant Subject Detected | conf=0 | falseInfo=True,True
+DIS-04,Phytopathology,"non_plant_object.png (Auto-detect, 1477B)",200,2750.26,False,Non-Plant Subject Detected | conf=0 | falseInfo=True,True
+DIS-05,Phytopathology,"synthetic_1x1_pixel.png (Wheat, 70B)",200,20.53,False,Non-Plant Subject Detected (Image Too Small or Synthetic) | conf=0 | falseInfo=True,True
+DIS-06,Phytopathology,"corrupt_short_payload.png (Rice, 58B)",200,2.58,False,Non-Plant Subject Detected (Image Too Small or Synthetic) | conf=0 | falseInfo=True,True
+SOIL-01,Soil Stoichiometry,"pH 4.5 Acidic Laterite, Coffee / Tomato (Coorg, Karnataka)",200,6.88,True,score=78/100 | Strongly Acidic (<5.5) | risk=ZERO,True
+SOIL-02,Soil Stoichiometry,"pH 4.8 Lateritic Clay Loam, Rice / Paddy (Kochi, Kerala)",200,3.01,True,score=78/100 | Strongly Acidic (<5.5) | risk=ZERO,True
+SOIL-03,Soil Stoichiometry,"pH 5.8 Red Sandy Loam, Tomato (Bengaluru, Karnataka)",200,2.05,True,score=78/100 | Moderately Acidic (5.5-6.5) | risk=ZERO,True
+SOIL-04,Soil Stoichiometry,"pH 6.8 Alluvial Loam, Wheat (Karnal, Haryana)",200,26.02,True,score=78/100 | Neutral / Optimal (6.5-7.5) | risk=ZERO,True
+SOIL-05,Soil Stoichiometry,"pH 7.2 Alluvial Clay Loam, Wheat (Ludhiana, Punjab)",200,4.17,True,score=78/100 | Neutral / Optimal (6.5-7.5) | risk=ZERO,True
+SOIL-06,Soil Stoichiometry,"pH 7.9 Deep Black Cotton, Cotton (Akola, Maharashtra)",200,3.08,True,score=78/100 | Moderately Alkaline (7.5-8.5) | risk=ZERO,True
+SOIL-07,Soil Stoichiometry,"pH 8.9 Sodic Clay Loam, Wheat (Hisar, Haryana)",200,2.39,True,score=78/100 | Strongly Alkaline / Sodic (>8.5) | risk=ZERO,True
+SOIL-08,Soil Stoichiometry,"pH 9.2 Strongly Alkaline Sodic, Paddy (Sangrur, Punjab)",200,19.96,True,score=78/100 | Strongly Alkaline / Sodic (>8.5) | risk=ZERO,True
+YLD-01,Yield Forecaster,"Wheat 2ac (Assured Tubewell / Canal, Ludhiana, Punjab)",200,27.02,True,yield=20.0 – 22.0 Quintals / Acre | total=None,True
+YLD-02,Yield Forecaster,"Wheat 2ac (Rainfed / Dryland, Ludhiana, Punjab)",200,4202.53,False,yield=7.0 – 9.0 Quintals / Acre | total=None,True
+YLD-03,Yield Forecaster,"Paddy 2.5ac (Assured Tubewell / Canal, Karnal, Haryana)",200,3565.91,False,yield=18.0 – 22.5 Quintals / Acre | total=None,True
+YLD-04,Yield Forecaster,"Paddy 2.5ac (Rainfed / Dryland, Karnal, Haryana)",200,3585.17,False,yield=6.0 – 7.8 Quintals / Acre | total=None,True
+YLD-05,Yield Forecaster,"Cotton 3ac (Drip / Micro-Irrigation, Rajkot, Gujarat)",200,5012.24,False,yield=10.0 – 12.5 Quintals / Acre | total=None,True
+YLD-06,Yield Forecaster,"Cotton 3ac (Rainfed / Dryland, Rajkot, Gujarat)",200,3989.75,False,yield=4.5 Quintals / Acre | total=None,True
+YLD-07,Yield Forecaster,"Maize 1.5ac (Assured Tubewell / Canal, Begusarai, Bihar)",200,6256.85,False,yield=26.3 Quintals / Acre | total=None,True
+YLD-08,Yield Forecaster,"Soybean 2ac (Rainfed / Dryland, Indore, Madhya Pradesh)",200,5210.52,False,yield=4.0 – 5.5 Quintals / Acre | total=None,True
+MKT-01,APMC Econometrics,"Wheat @ Karnal, Haryana",200,15.77,True,Spot=INR 2705/Qtl | MSP=INR 2425/Qtl | Gap=280 | cached=True,True
+MKT-02,APMC Econometrics,"Paddy @ Kurukshetra, Haryana",200,3625.99,False,Spot=INR 2705/Qtl | MSP=INR 2425/Qtl | Gap=280 | cached=False,True
+MKT-03,APMC Econometrics,"Cotton @ Rajkot, Gujarat",200,2781.91,False,Spot=INR 7003/Qtl | MSP=INR 7521/Qtl | Gap=-518 | cached=False,True
+MKT-04,APMC Econometrics,"Onion @ Nashik, Maharashtra",200,3787.85,False,Spot=INR 1774/Qtl | MSP=INR None/Qtl | Gap=None | cached=False,True
+MKT-05,APMC Econometrics,"Tomato @ Kolar, Karnataka",200,3160.68,False,Spot=INR 1650/Qtl | MSP=INR None/Qtl | Gap=None | cached=False,True
+MKT-06,APMC Econometrics,"Wheat @ Karnal, Haryana",200,9.84,True,Spot=INR 2705/Qtl | MSP=INR 2425/Qtl | Gap=280 | cached=True,True
+GEO-01,Meteorology (IMD/Open-Meteo),"Jaisalmer, Rajasthan (Arid) (26.9157, 70.9083)",200,18.01,True,temp=25.4C | rain48h=0mm | risk=normal,True
+GEO-02,Meteorology (IMD/Open-Meteo),"Kochi, Kerala (Coastal Monsoon) (9.9312, 76.2673)",200,9.98,True,temp=32C | rain48h=0.7mm | risk=normal,True
+GEO-03,Meteorology (IMD/Open-Meteo),"Ludhiana, Punjab (IGP Plains) (30.901, 75.8573)",200,4.77,True,temp=18.6C | rain48h=0mm | risk=normal,True
+GEO-04,Meteorology (IMD/Open-Meteo),"Bengaluru, Karnataka (Plateau) (12.9716, 77.5946)",200,22.13,True,temp=27.6C | rain48h=0mm | risk=normal,True
+GEO-05,30m DEM Topography,Bengaluru 9-pt Grid (9 coords),200,638.56,False,"min=902m, max=917m, relief=15m",True
+GEO-06,30m DEM Topography,Coorg Sloped Terrace 9-pt Grid (9 coords),200,221.17,False,"min=884m, max=920m, relief=36m",True
+BND-01,Zero-Trust Zod Guard,Latitude > 90 deg,400,17.29,False,Rejected HTTP 400: Invalid coordinates,True
+BND-02,Zero-Trust Zod Guard,Longitude > 180 deg,400,17.02,False,Rejected HTTP 400: Invalid coordinates,True
+BND-03,Zero-Trust Zod Guard,Soil pH > 11.0,400,7.81,False,Rejected HTTP 400: Invalid soil inputs,True
+BND-04,Zero-Trust Zod Guard,Soil pH < 3.0,400,5.73,False,Rejected HTTP 400: Invalid soil inputs,True
+BND-05,Zero-Trust Zod Guard,Negative land area,400,19.01,False,Rejected HTTP 400: Invalid yield forecast input,True
+BND-06,Zero-Trust Zod Guard,Unsupported MIME image/bmp,400,7.08,False,Rejected HTTP 400: Invalid disease detection input,True

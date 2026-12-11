@@ -1,0 +1,50 @@
+{
+  "captured": [
+    [
+      "fig_s1_dashboard.png",
+      "Fig. S1: Executive Dashboard, Live GPS Weather & 10-Crop APMC Mandi Ticker"
+    ],
+    [
+      "fig_s2_disease_scanner.png",
+      "Fig. S2: Clinical Disease Scanner Output & Non-Agricultural Subject Verification Shield"
+    ],
+    [
+      "fig_s3_soil_analysis.png",
+      "Fig. S3: ICAR Soil Health Card (SHC) Stoichiometry & Nutrition Prescription Output"
+    ],
+    [
+      "fig_s4_agro_radar.png",
+      "Fig. S4: Agro Radar 360-Degree IMD Weather, ICAR Disease, Pest Surge & Field Ops Console"
+    ],
+    [
+      "fig_s5_yield_forecaster.png",
+      "Fig. S5: Multi-Factor ICAR Yield Forecaster & Irrigated vs Rainfed Margin Output"
+    ],
+    [
+      "fig_s6_field_gis_map.png",
+      "Fig. S6: Field GIS Mapper, Cadastral Plot Scouting & NDVI Zones"
+    ],
+    [
+      "fig_s7_market_apmc.png",
+      "Fig. S7: APMC Mandi Market Intelligence, MSP Spread & e-NWR Storage Advisory"
+    ],
+    [
+      "fig_s8_3d_agri_earth_globe.png",
+      "Fig. S8: 3D Agri Earth WebGL Satellite Globe with Live GPS Field Pin"
+    ],
+    [
+      "fig_s9_3d_solar_bio_twin.png",
+      "Fig. S9: World-First 3D Heliocentric Solar-Bio & Canopy Dew-Dryoff Twin + PDF Export"
+    ]
+  ],
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 429 ()",
+    "Failed to load resource: the server responded with a status of 429 ()",
+    "Failed to load resource: the server responded with a status of 429 ()",
+    "Failed to load resource: the server responded with a status of 429 ()",
+    "Failed to load resource: the server responded with a status of 429 ()",
+    "Failed to load resource: the server responded with a status of 429 ()"
+  ],
+  "page_errors": [],
+  "same_origin_failed_requests": []
+}

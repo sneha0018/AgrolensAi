@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AgroLensAI: Patent Specification</title>
+<style>
+  @page {
+    size: A4;
+    margin: 20mm 20mm 20mm 25mm;
+  }
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 9.36pt;
+    line-height: 1.235;
+    color: #000000;
+    background: #ffffff;
+    margin: 0;
+    padding: 0;
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+  }
+  .patent-page {
+    page-break-after: always;
+    break-after: page;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  .patent-page:last-child {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  .patent-title {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12.3pt;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    line-height: 1.25;
+    margin-bottom: 9.5px;
+    letter-spacing: 0.2px;
+  }
+  .patent-heading {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 10.4pt;
+    font-weight: bold;
+    text-align: left;
+    text-transform: uppercase;
+    margin-top: 7.6px;
+    margin-bottom: 3.8px;
+    border-bottom: 0.8px solid #000000;
+    padding-bottom: 1.5px;
+  }
+  .patent-subheading {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 9.3pt;
+    font-weight: bold;
+    text-align: left;
+    margin-top: 5.7px;
+    margin-bottom: 2.4px;
+  }
+  .claim-heading {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 9.5pt;
+    font-weight: bold;
+    text-align: left;
+    margin-top: 7.6px;
+    margin-bottom: 2.8px;
+    color: #111111;
+  }
+  p {
+    margin: 0 0 4.94px 0;
+    text-align: justify;
+    text-justify: inter-word;
+    text-indent: 20px;
+  }
+  .claim-p {
+    margin: 0 0 4.94px 0;
+    text-align: justify;
+    text-justify: inter-word;
+    text-indent: 0;
+    padding-left: 0;
+  }
+  .sheet-header {
+    font-size: 8.5pt;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 0.8px solid #000000;
+    padding-bottom: 2px;
+    margin-top: 6px;
+    margin-bottom: 4px;
+  }
+  .statutory-box {
+    margin-top: 13.3px;
+    padding-top: 7.6px;
+    border-top: 1px solid #111111;
+    font-size: 8.5pt;
+    line-height: 1.35;
+  }
+</style>
+</head>
+<body>
+
+<!-- ========================================================================= -->
+<!-- PAGE 1: TITLE, FIELD OF INVENTION, BACKGROUND INVENTION (PARAGRAPHS 1 - 4) -->
+<!-- ========================================================================= -->
+<div class="patent-page" id="sheet-1">
+  <div class="patent-title">
+    AgroLensAI: An Edge-Resilient Multimodal Artificial Intelligence Framework for Closed-Loop Phytopathology, Soil Chemistry Stoichiometry, and Spatial Agronomic Intelligence
+  </div>
+
+  <div class="patent-heading">FIELD OF INVENTION</div>
+  <p>This invention mainly relates to the fields of artificial intelligence, agricultural informatics, multimodal computer vision, soil chemistry stoichiometry, and spatial agro-econometrics. Specifically, it is not an abstract algorithmic concept or general-purpose software, but a concrete computer-implemented system operating across edge devices and cloud infrastructure to deliver real-time agronomic decision intelligence for agricultural producers. The primary core function of this system is that it automatically performs dual-stage optical verification on captured crop foliage without manual human intervention, simultaneously validating botanical authenticity and diagnosing phytopathological lesions while enforcing strict chemical dilution safety ceilings. In addition, the system comprises a second core function operating in zero-connectivity or bandwidth-constrained environments, wherein it dynamically integrates laboratory soil health parameters, micro-topographical elevation gradients, and wholesale commodity price benchmarks to synthesize localized, stoichiometrically balanced fertigation and harvest marketing advisories. Whether deployed on low-cost mobile handsets during active field scouting or executed within centralized extension servers, the invention continuously couples real-time sensory inputs with verified agronomic knowledge graphs, providing autonomous, fault-tolerant clinical recommendations that protect crop biosecurity and eliminate smallholder economic distress.</p>
+
+  <div class="patent-heading">BACKGROUND INVENTION</div>
+  <p>Traditional agricultural management systems rely almost exclusively on fragmented, disconnected methodologies wherein farmers must manually interpret complex soil test cards, consult physical chemical dosage charts, and visually evaluate crop foliar abnormalities through subjective guesswork. Such manual diagnostic procedures frequently lead to catastrophic misidentifications, resulting in inappropriate fungicide applications, systemic chemical overuse, and severe secondary environmental contamination. Furthermore, conventional mobile agronomy tools generally operate as naive wrappers around generic external artificial intelligence application programming interfaces. When smallholders capture photographs of random non-plant artifacts or non-agricultural foliage, these generic systems generate hallucinatory diagnoses, inventing fictitious viral or fungal infections on objects such as footwear, clothing, or weeds. This lack of automated botanical gating creates severe risks of chemical poisoning and unnecessary financial expenditure for smallholder farmers who lack formal phytopathological training. In addition, existing agricultural extension services fail to correlate foliar disease manifestations with underlying root-zone soil chemical deficiencies, treating visual leaf symptoms in total isolation from soil acidity, electrical conductivity, and micronutrient imbalances.</p>
+  <p>Conventional approaches to crop fertilization suffer from profound operational limitations, as recommendations are typically provided as static regional averages that completely ignore the micro-level chemical dynamics of individual farm plots. When soil test reports indicate extreme acidity or sodicity, standard calculators merely suggest generalized nitrogen, phosphorus, and potassium applications without computing the exact stoichiometric requirements for chemical amendments such as agricultural lime or gypsum. Consequently, broadcasted fertilizers undergo chemical fixation in acidic soils or severe volatilization in alkaline vertisols, resulting in nutrient uptake efficiencies plummeting below thirty percent. Moreover, smallholders rarely possess the technical knowledge required to calculate split fertigation timings that match specific crop phenological growth stages, leading to excessive basal nitrogen application that promotes vegetative succulence and renders crops highly vulnerable to opportunistic fungal pathogens. The absence of a closed-loop diagnostic framework linking real-time foliar pathology directly to soil electrochemical properties represents a persistent and critical deficiency in existing agricultural advisory platforms.</p>
+  <p>Existing agricultural market advisory applications depend on delayed historical price tables or static national averages that fail to reflect the instantaneous spatial economics of local wholesale agricultural produce market committees. Smallholders harvesting perishable horticultural commodities are chronically vulnerable to arbitrary price discounts imposed by intermediary commission agents who exploit minor moisture variances or uncalibrated grain refraction percentages. Current platforms lack automated mechanisms to evaluate fair average quality specifications against official Commission for Agricultural Costs and Prices statutory benchmarks, leaving farmers unaware of whether prevailing spot bids fall below statutory Minimum Support Prices. Furthermore, smallholders cannot determine the economic viability of holding harvested produce in rural warehouses due to the absence of predictive models that account for monthly storage fees, shrinkage losses, and anticipated market arrivals. This information asymmetry forces smallholders into distress selling during peak post-harvest gluts, forfeiting significant revenue that could be retained through structured storage financing, regulated warehouse receipt lending, and direct participation in electronic trading networks.</p>
+  <p>A fundamental architectural limitation across contemporary precision agriculture software is their absolute dependence on high-bandwidth, continuous cloud connectivity. Rural farming landscapes across developing economies frequently suffer from prolonged cellular network dropouts, high packet latency, and complete internet dead zones. When edge mobile devices lose connectivity, existing applications fail abruptly, locking farmers out of critical disease advisories, irrigation calculators, and land boundary measurements during urgent field operations. The project recognizes that existing systems lack local client-side persistence, fail to execute deterministic fallback algorithms when remote servers time out, and do not incorporate zero-trust input validation boundaries to reject biologically impossible soil or geographic coordinates. Furthermore, typical web frameworks do not manage device hardware constraints, causing catastrophic browser crashes when large raster maps or tensor calculations exhaust local mobile random-access memory. Consequently, there is an urgent and unfulfilled need for an edge-resilient, fault-tolerant agronomic framework that seamlessly switches between cloud-native deep learning pipelines and deterministic offline agronomic engines while guaranteeing zero-downtime decision support for smallholder agricultural communities.</p>
+</div>
+
+<!-- ========================================================================= -->
+<!-- PAGE 2: SUMMARY OF THE INVENTION & DETAILED DESCRIPTION (MODULES 100 - 300)-->
+<!-- ========================================================================= -->
+<div class="patent-page" id="sheet-2">
+  <div class="patent-heading">SUMMARY OF THE INVENTION</div>
+  <p>The present invention, designated as AgroLensAI, is a production-grade, fault-tolerant multimodal artificial intelligence framework designed to provide comprehensive, closed-loop agronomic intelligence across edge mobile devices and cloud infrastructure. The invention resolves the fundamental limitations of prior art by introducing an automated, multi-tiered pipeline that unifies real-time phytopathology verification, stoichiometric soil amendment calculations, micro-topographical hydrological modeling, spatial mandi price econometrics, and geodesic land plot surveying into a singular, cohesive architecture. When a farmer captures crop foliar imagery, the system executes an automated two-stage optical verification protocol that first evaluates botanical authenticity to reject non-plant imagery with calibrated truth verification scores, and subsequently classifies pathological lesions against verified national agricultural research benchmarks. To guarantee smallholder chemical safety, the system automatically inspects prescribed chemical formulations and caps knapsack pump spray dilutions to strict toxicological ceilings, eliminating acute human poisoning, pesticide-induced phytotoxicity, groundwater runoff contamination, and unnecessary capital expenditure on redundant crop protection chemicals across rural farming communities.</p>
+  <p>The invention further establishes a closed-loop soil chemistry optimization engine that ingests quantitative parameters from national Soil Health Cards or electrochemical sensor arrays, mathematically evaluating soil pH, electrical conductivity, available primary macronutrients, and organic carbon fractions. Upon detecting pathological soil acidity or sodicity, the system computes the exact stoichiometric tonnage of agricultural lime or phosphogypsum required per acre to restore root-zone chemical equilibrium prior to standard fertilization. The engine then synthesizes an optimized, split fertigation schedule that dynamically divides chemical fertilizers across basal, active tillering, and panicle initiation stages, synchronizing nutrient delivery with crop physiological demand to prevent leaching losses. In addition, the system integrates digital elevation models to derive spatial slope gradients and hydrological drainage vectors across farm plots, coupling localized elevation dynamics with FAO-56 Penman-Monteith daily evapotranspiration equations and soil moisture depletion fractions to compute precise crop water deficits, run-off vectors, and pump duration advisories for drip and furrow irrigation networks.</p>
+  <p>To eliminate smallholder economic vulnerability, the invention integrates a spatial mandi econometrics engine that dynamically monitors wholesale modal bids across regional agricultural produce market committees, anchoring live auction data against statutory Minimum Support Price gazettes. The system analyzes arrival seasonality pressure to classify market conditions into peak gluts, lean supply, or tight deficits, simultaneously generating storage advisory strategies that compare anticipated price appreciation against rural warehousing, handling tariffs, and transit costs. Furthermore, the invention incorporates a geodesic plot scouting module that records continuous GPS coordinate streams during perimeter walking, executing Shoelace surveyor acreage computations and compiling tamper-evident crop insurance dossiers compatible with national agricultural insurance frameworks. Operating under a zero-trust runtime validation architecture, the system enforces strict boundary schemas that reject corrupt inputs while utilizing embedded local persistence and an automated sub-four-second circuit breaker to guarantee instantaneous, deterministic fallback responses whenever network connectivity is interrupted, thereby ensuring uninterrupted smallholder operational continuity across remote agrarian regions.</p>
+
+  <div class="patent-heading">DETAILED DESCRIPTION OF THE INVENTION</div>
+  <div class="patent-subheading">100 &ndash; Optical Acquisition and Telemetry Control Module</div>
+  <p>The Optical Acquisition and Telemetry Control Module (100) performs as the primary sensory ingestion interface between the agricultural producer and the AgroLensAI platform, capturing high-resolution foliar imagery, acoustic voice streams, and spatial telemetry. The module comprises a Camera and File Input Interface (110), an Audio Voice Ingestion Interface (120), a Global Positioning System Telemetry Interface (130), an Offline Mode Selector (140), an Environmental Sensor Buffer (150), and a Session State Manager (160). In operation, the Camera and File Input Interface (110) captures digital optical frames of plant foliage, stems, or fruit tissues using standard mobile optical sensors, automatically stripping exchangeable image file format metadata to preserve user privacy while bicubically scaling images to optimal pixel dimensions for neural processing. The Global Positioning System Telemetry Interface (130) obtains real-time spatial coordinates, geotagging field observations to establish agro-climatic context. When cellular connectivity becomes unavailable, the Offline Mode Selector (140) seamlessly redirects data flows toward local browser-based storage structures, allowing continuous field scouting without interruption.</p>
+
+  <div class="patent-subheading">200 &ndash; Dual-Stage Phytopathology and Truth Verification Module</div>
+  <p>The Dual-Stage Phytopathology and Truth Verification Module (200) represents the primary clinical diagnostic layer of the AgroLensAI system, responsible for botanical authentication, lesion morphology extraction, and chemical safety calibration. The module comprises an Image Preprocessing Engine (210), a Gate 1 Botanical Authenticity Filter (220), a Gate 2 Pathological Lesion Classifier (230), an ICAR Clinical Pathology Engine (240), an Automated Truth Verification Guardrail (250), and a CIBRC Knapsack Dosage Safety Limiter (260). When an optical image is received, the Gate 1 Botanical Authenticity Filter (220) evaluates tensor characteristics to determine whether the subject represents authentic agricultural plant tissue; if non-plant subjects are detected, the system triggers an immediate clinical refusal, preventing false diagnosis. For verified plant tissue, the Gate 2 Pathological Lesion Classifier (230) analyzes necrotic spot morphology, chlorotic halos, and fungal pustules, generating a differential diagnosis that distinguishes biotic infections from abiotic nutritional deficiencies. Crucially, the CIBRC Knapsack Dosage Safety Limiter (260) inspects chemical prescriptions and caps dilution rates to smallholder standards, ensuring spray tank concentrations never exceed safe thresholds.</p>
+
+  <div class="patent-subheading">300 &ndash; Soil Chemistry and Stoichiometric Amendment Module</div>
+  <p>The Soil Chemistry and Stoichiometric Amendment Module (300) operates as the chemical intelligence engine of the platform, transforming raw laboratory soil tests and sensor readings into balanced nutrient delivery plans. The module comprises a Soil Health Card Ingestion Interface (310), an Electrochemical Metric Evaluator (320), a Soil Acidity and Sodicity Classifier (330), a Stoichiometric Mineral Amendment Calculator (340), a Split Fertigation Scheduling Engine (350), and a Micronutrient Remediation Balancer (360). The module parses laboratory measurements of soil pH, electrical conductivity, organic carbon percentage, and available nitrogen, phosphorus, and potassium. If soil pH falls below six point two, the Stoichiometric Mineral Amendment Calculator (340) computes the exact agricultural lime or dolomite tonnage required to neutralize active exchangeable aluminum ions and unlock phosphorus availability. Conversely, if soil pH exceeds eight point zero, the module calculates the required phosphogypsum tonnage and leaching fractions to displace exchangeable sodium. The Split Fertigation Scheduling Engine (350) then formulates commercial fertilizer applications divided into basal, active tillering, and flowering stages, maximizing nutrient uptake efficiency.</p>
+</div>
+
+<!-- ========================================================================= -->
+<!-- PAGE 3: DETAILED DESCRIPTION (MODULES 400 - 800) & OPERATIONAL FLOW       -->
+<!-- ========================================================================= -->
+<div class="patent-page" id="sheet-3">
+  <div class="patent-heading" style="margin-top:0;">DETAILED DESCRIPTION OF THE INVENTION (CONTINUED)</div>
+  <div class="patent-subheading">400 &ndash; Micro-Topographical and Hydrological Modeling Module</div>
+  <p>The Micro-Topographical and Hydrological Modeling Module (400) provides spatial terrain intelligence and precision irrigation scheduling by modeling surface water dynamics across agricultural plots. The module comprises an SRTM DEM Batch Ingestion Engine (410), a 70-Point Payload Chunking Controller (420), a Micro-Topographical Slope and Aspect Calculator (430), an FAO-56 Penman-Monteith Evapotranspiration Calculator (440), a Deterministic Elevation Fallback Engine (450), and a Hydrological Runoff Mapper (460). To comply with upstream network service limits, the 70-Point Payload Chunking Controller (420) slices large coordinate arrays into discrete batches below seventy coordinate pairs before dispatching elevation requests. If upstream elevation services become unreachable or time out, the Deterministic Elevation Fallback Engine (450) automatically synthesizes micro-topographical elevation profiles using geographic distance derivatives and trigonometric terrain estimators. The FAO-56 Penman-Monteith Evapotranspiration Calculator (440) integrates daily solar radiation, ambient air temperature, relative humidity, and wind speed parameters to derive reference crop evapotranspiration, calculating soil moisture deficits and generating actionable irrigation duration advisories for drip and furrow networks.</p>
+
+  <div class="patent-subheading">500 &ndash; Spatial Mandi Econometrics and Market Intelligence Module</div>
+  <p>The Spatial Mandi Econometrics and Market Intelligence Module (500) delivers real-time market price discovery and strategic storage advisory services to shield smallholders from unremunerative commodity transactions. The module comprises an Agmarknet Wholesale Price Ingestion Engine (510), a CACP Statutory MSP Anchor (520), a Modal Price Spread Estimator (530), an Arrival Seasonality Pressure Indexer (540), a Fair Average Quality Moisture Discount Protector (550), and a Warehouse Holding Economics Calculator (560). The module ingests daily wholesale modal prices from regional Agricultural Produce Market Committees and correlates these bids against statutory Minimum Support Price baselines established by the Commission for Agricultural Costs and Prices. The Arrival Seasonality Pressure Indexer (540) tracks harvest inflow volumes to identify market gluts versus lean supply phases. Crucially, the Fair Average Quality Moisture Discount Protector (550) compares grain moisture readings against statutory tolerance thresholds, protecting farmers from predatory arhtiya discounts. Furthermore, the Warehouse Holding Economics Calculator (560) evaluates storage appreciation projections against monthly warehousing tariffs, advising whether farmers should sell immediately or hold produce.</p>
+
+  <div class="patent-subheading">600 &ndash; Geodesic Polygon Plot Scouting and Boundary Dossier Module</div>
+  <p>The Geodesic Polygon Plot Scouting and Boundary Dossier Module (600) enables precise geospatial land surveying, crop acreage calculation, and automated insurance documentation directly on mobile edge devices. The module comprises a Continuous GPS Coordinate Streaming Engine (610), a Geodesic Haversine Distance Filter (620), a Shoelace Surveyor Acreage Calculator (630), a Cadastral Khasra Boundary Compliance Checker (640), an Insurance Dossier Compilation Engine (650), and a GeoJSON Spatial Vector Exporter (660). In operation, as a farmer traverses the physical perimeter of a land parcel, the Continuous GPS Coordinate Streaming Engine (610) captures coordinate vertices, applying Haversine geodesic filtering to eliminate spurious satellite drift. The Shoelace Surveyor Acreage Calculator (630) computes the exact surface area in acres by executing closed-loop polygon coordinate geometry. The Insurance Dossier Compilation Engine (650) integrates the calculated boundary coordinates, measured land size, crop phenological stage, and timestamped optical foliage photographs into a tamper-evident dossier formatted for statutory crop insurance claims under the Pradhan Mantri Fasal Bima Yojana framework.</p>
+
+  <div class="patent-subheading">700 &ndash; Zero-Trust Boundary Validation and Circuit-Breaker Module</div>
+  <p>The Zero-Trust Boundary Validation and Circuit-Breaker Module (700) enforces strict security constraints and architectural resilience across all input channels and upstream communication interfaces of the AgroLensAI platform. The module comprises a Zod Runtime Schema Gate (710), a Geographic Coordinate Bounds Filter (720), a Stoichiometric Chemical Range Validator (730), a Disallowed MIME Type Rejection Filter (740), an Automated Upstream Circuit Breaker (750), and an Exception Trapping and Isolation Engine (760). Every data payload received from edge clients or third-party gateways is subjected to rigorous zero-trust schema validation before processing. The Geographic Coordinate Bounds Filter (720) rejects non-viable latitude and longitude values, while the Stoichiometric Chemical Range Validator (730) flags soil pH values outside cultivable agronomic boundaries, immediately issuing standardized HTTP four hundred error responses. Additionally, the Automated Upstream Circuit Breaker (750) enforces a four-second latency ceiling on cloud artificial intelligence requests, instantly severing hanging network connections and redirecting processing to local deterministic agronomic engines to maintain system responsiveness.</p>
+
+  <div class="patent-subheading">800 &ndash; Edge Persistence and Offline Synchronization Module</div>
+  <p>The Edge Persistence and Offline Synchronization Module (800) guarantees continuous, zero-downtime application availability in bandwidth-constrained and completely disconnected rural field environments. The module comprises an IndexedDB Local Database Engine (810), a ServiceWorker Cache-First Controller (820), an Embedded Deterministic Agronomic Rule Engine (830), an Offline Transaction Queue (840), a Bidirectional Delta Synchronizer (850), and a Conflict Resolution Engine (860). All static web assets, mathematical models, and cached agricultural benchmarks are persisted locally within the client device by the ServiceWorker Cache-First Controller (820), allowing instantaneous offline boot times. When field diagnostic or surveying operations occur without cellular connectivity, transaction records are stored within the IndexedDB Local Database Engine (810). The Embedded Deterministic Agronomic Rule Engine (830) processes soil and crop inputs locally, generating verified ICAR and CIBRC advisories without remote dependency. Once network connectivity is restored, the Bidirectional Delta Synchronizer (850) securely transmits queued transactions to central servers, resolving state conflicts through timestamped consensus algorithms.</p>
+
+  <div class="patent-subheading">Operational Flow of the Invention</div>
+  <p>In overall operation, the AgroLensAI platform executes an integrated, circular processing workflow beginning when field telemetry or crop leaf imagery is captured by the Optical Acquisition and Telemetry Control Module (100). The received sensory data is immediately sanitized and validated against strict Zod runtime schemas by the Zero-Trust Boundary Validation and Circuit-Breaker Module (700), rejecting malformed coordinates or unprocessable file payloads. Validated foliar images are evaluated by the Dual-Stage Phytopathology and Truth Verification Module (200), which performs botanical authentication, lesion classification, and knapsack dosage capping. Simultaneously, soil test metrics are processed by the Soil Chemistry and Stoichiometric Amendment Module (300) to synthesize balanced lime, gypsum, and split NPK fertilizer prescriptions. Surface elevation arrays are processed through 70-point chunks by the Micro-Topographical and Hydrological Modeling Module (400), providing slope gradients and evapotranspiration calculations. Market commodities are evaluated against statutory benchmarks by the Spatial Mandi Econometrics Module (500), while land perimeters are surveyed by the Geodesic Polygon Plot Scouting Module (600). Throughout the entire workflow, the Edge Persistence and Offline Synchronization Module (800) guarantees seamless execution, dynamically deploying deterministic fallbacks whenever network connectivity is lost.</p>
+</div>
+
+<!-- ========================================================================= -->
+<!-- PAGE 4: DRAWINGS AND FIGURES & OFFICIAL PATENT DRAWING SCHEMATIC (FIG. 1) -->
+<!-- ========================================================================= -->
+<div class="patent-page" id="sheet-4">
+  <div class="patent-heading" style="margin-top:0;">DRAWINGS AND FIGURES OF THE INVENTION</div>
+  <p>FIG. 1 illustrates the comprehensive system architecture and functional block diagram of the AgroLensAI framework configured for edge-resilient multimodal digital agronomy, closed-loop phytopathology, stoichiometric soil amendment, micro-topographical modeling, and spatial market intelligence. As depicted in FIG. 1, the overall framework comprises eight major interconnected subsystems designated as Module 100 through Module 800, collaborating across client edge devices and cloud runtime environments. Specifically, the architecture includes an Optical Acquisition and Telemetry Control Module (100), a Dual-Stage Phytopathology and Truth Verification Module (200), a Soil Chemistry and Stoichiometric Amendment Module (300), a Micro-Topographical and Hydrological Modeling Module (400), a Spatial Mandi Econometrics and Market Intelligence Module (500), a Geodesic Polygon Plot Scouting and Boundary Dossier Module (600), a Zero-Trust Boundary Validation and Circuit-Breaker Module (700), and an Edge Persistence and Offline Synchronization Module (800). Each designated module contains specialized internal functional units structured to execute specific agronomic, mathematical, or telemetric sub-tasks, establishing a multi-tiered pipeline that operates reliably under high-bandwidth cloud connectivity as well as total offline edge isolation.</p>
+  <p>Referring to FIG. 1 in granular detail, the Optical Acquisition and Telemetry Control Module (100) incorporates functional units 110 through 160 to capture sensory inputs and manage operational modes. The Dual-Stage Phytopathology and Truth Verification Module (200) encompasses functional units 210 through 260, executing botanical gating, lesion classification, and knapsack chemical dosage capping. The Soil Chemistry and Stoichiometric Amendment Module (300) incorporates functional units 310 through 360, deriving stoichiometric mineral lime or gypsum amendments and split fertigation timing. The Micro-Topographical and Hydrological Modeling Module (400) includes functional units 410 through 460, managing 70-point DEM payload batching, slope estimation, and evapotranspiration modeling. The Spatial Mandi Econometrics Module (500) contains functional units 510 through 560, correlating Agmarknet wholesale bids with statutory Minimum Support Prices and storage economics. The Geodesic Polygon Plot Scouting Module (600) integrates functional units 610 through 660, executing Shoelace acreage calculations and insurance dossier generation. The Zero-Trust Boundary Validation Module (700) comprises units 710 through 760, enforcing schema security, while the Edge Persistence Module (800) integrates units 810 through 860 to manage local IndexedDB caching and synchronization.</p>
+
+  <div style="margin-top:4px; text-align:center;">
+    <div class="sheet-header">
+      <span>Applicant(s) Name(s): Suraj S. Rao, Yesh Pavi, Sneha S., Shriraksha</span>
+      <span>Total number of sheets: 1 &nbsp;|&nbsp; Sheet No: 1</span>
+    </div>
+    
+<svg width="710" height="375" viewBox="0 0 740 395" xmlns="http://www.w3.org/2000/svg" style="display:block; margin:6px auto; background:#ffffff; border:1px solid #111111; padding:6px;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111111" />
+    </marker>
+  </defs>
+
+  <!-- Outer Dashed System Boundary -->
+  <rect x="5" y="5" width="730" height="385" fill="#ffffff" stroke="#111111" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <text x="370" y="23" text-anchor="middle" font-family="Times New Roman, serif" font-size="12" font-weight="bold" fill="#000000">FIG. 1: AGROLENSAI MULTIMODAL SYSTEM ARCHITECTURE BLOCK DIAGRAM</text>
+  
+  <!-- Row 1: Vertical Modules 100 to 600 -->
+  <!-- Module 100 -->
+  <g transform="translate(14, 34)">
+    <rect x="0" y="0" width="112" height="215" fill="#f8fafc" stroke="#000000" stroke-width="1.1"/>
+    <text x="56" y="16" text-anchor="middle" font-family="Times New Roman, serif" font-size="9" font-weight="bold">100</text>
+    <text x="56" y="27" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.5" font-weight="bold">OPTICAL &amp; TELEMETRY</text>
+    <rect x="5" y="34" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="50" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">110 Camera Input</text>
+    <rect x="5" y="63" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="79" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">120 Audio / Voice</text>
+    <rect x="5" y="92" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="108" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">130 GPS Telemetry</text>
+    <rect x="5" y="121" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="137" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">140 Mode Selector</text>
+    <rect x="5" y="150" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="166" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">150 Sensor Buffer</text>
+    <rect x="5" y="179" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="195" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">160 Session Mgr</text>
+  </g>
+
+  <!-- Module 200 -->
+  <g transform="translate(134, 34)">
+    <rect x="0" y="0" width="112" height="215" fill="#f8fafc" stroke="#000000" stroke-width="1.1"/>
+    <text x="56" y="16" text-anchor="middle" font-family="Times New Roman, serif" font-size="9" font-weight="bold">200</text>
+    <text x="56" y="27" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.5" font-weight="bold">PHYTOPATHOLOGY</text>
+    <rect x="5" y="34" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="50" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">210 Preprocessor</text>
+    <rect x="5" y="63" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="79" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">220 Gate 1 Sanity</text>
+    <rect x="5" y="92" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="108" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">230 Gate 2 Classifier</text>
+    <rect x="5" y="121" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="137" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">240 Conf. Validator</text>
+    <rect x="5" y="150" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="166" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">250 Edge Fallback</text>
+    <rect x="5" y="179" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="195" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">260 Dilution Engine</text>
+  </g>
+
+  <!-- Module 300 -->
+  <g transform="translate(254, 34)">
+    <rect x="0" y="0" width="112" height="215" fill="#f8fafc" stroke="#000000" stroke-width="1.1"/>
+    <text x="56" y="16" text-anchor="middle" font-family="Times New Roman, serif" font-size="9" font-weight="bold">300</text>
+    <text x="56" y="27" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.5" font-weight="bold">SOIL STOICHIOMETRY</text>
+    <rect x="5" y="34" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="50" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">310 NPK Stoich.</text>
+    <rect x="5" y="63" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="79" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">320 Acidity / Lime</text>
+    <rect x="5" y="92" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="108" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">330 Gypsum / Sodic</text>
+    <rect x="5" y="121" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="137" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">340 Org. Carbon Adj</text>
+    <rect x="5" y="150" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="166" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">350 Fert. Formulator</text>
+    <rect x="5" y="179" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="195" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">360 Deficiency Rule</text>
+  </g>
+
+  <!-- Module 400 -->
+  <g transform="translate(374, 34)">
+    <rect x="0" y="0" width="112" height="215" fill="#f8fafc" stroke="#000000" stroke-width="1.1"/>
+    <text x="56" y="16" text-anchor="middle" font-family="Times New Roman, serif" font-size="9" font-weight="bold">400</text>
+    <text x="56" y="27" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.5" font-weight="bold">MICRO-TOPOGRAPHY</text>
+    <rect x="5" y="34" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="50" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">410 30m DEM Tiles</text>
+    <rect x="5" y="63" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="79" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">420 Bicubic Spline</text>
+    <rect x="5" y="92" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="108" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">430 Slope &amp; Aspect</text>
+    <rect x="5" y="121" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="137" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">440 Hydrology Flow</text>
+    <rect x="5" y="150" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="166" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">450 Contour Gen.</text>
+    <rect x="5" y="179" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="195" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">460 FAO-56 Penman</text>
+  </g>
+
+  <!-- Module 500 -->
+  <g transform="translate(494, 34)">
+    <rect x="0" y="0" width="112" height="215" fill="#f8fafc" stroke="#000000" stroke-width="1.1"/>
+    <text x="56" y="16" text-anchor="middle" font-family="Times New Roman, serif" font-size="9" font-weight="bold">500</text>
+    <text x="56" y="27" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.5" font-weight="bold">MANDI ECONOMETRICS</text>
+    <rect x="5" y="34" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="50" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">510 APMC Ingestion</text>
+    <rect x="5" y="63" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="79" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">520 MSP Benchmark</text>
+    <rect x="5" y="92" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="108" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">530 Inflow Pressure</text>
+    <rect x="5" y="121" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="137" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">540 FAQ Moisture Adj</text>
+    <rect x="5" y="150" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="166" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">550 e-NWR Storage</text>
+    <rect x="5" y="179" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="195" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">560 Logistics Router</text>
+  </g>
+
+  <!-- Module 600 -->
+  <g transform="translate(614, 34)">
+    <rect x="0" y="0" width="112" height="215" fill="#f8fafc" stroke="#000000" stroke-width="1.1"/>
+    <text x="56" y="16" text-anchor="middle" font-family="Times New Roman, serif" font-size="9" font-weight="bold">600</text>
+    <text x="56" y="27" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.5" font-weight="bold">GEODESIC SCOUTING</text>
+    <rect x="5" y="34" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="50" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">610 Vertex Streamer</text>
+    <rect x="5" y="63" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="79" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">620 Haversine Filter</text>
+    <rect x="5" y="92" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="108" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">630 Shoelace Area</text>
+    <rect x="5" y="121" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="137" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">640 Khasra Aligner</text>
+    <rect x="5" y="150" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="166" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">650 Telemetry Pack</text>
+    <rect x="5" y="179" width="102" height="25" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="56" y="195" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.8">660 PMFBY Dossier</text>
+  </g>
+
+  <!-- Central Interconnected System Bus -->
+  <line x1="20" y1="258" x2="720" y2="258" stroke="#000000" stroke-width="2.2"/>
+  <!-- Vertical Bus Drops to Modules 100-600 -->
+  <line x1="70" y1="249" x2="70" y2="258" stroke="#000000" stroke-width="1.2"/>
+  <line x1="190" y1="249" x2="190" y2="258" stroke="#000000" stroke-width="1.2"/>
+  <line x1="310" y1="249" x2="310" y2="258" stroke="#000000" stroke-width="1.2"/>
+  <line x1="430" y1="249" x2="430" y2="258" stroke="#000000" stroke-width="1.2"/>
+  <line x1="550" y1="249" x2="550" y2="258" stroke="#000000" stroke-width="1.2"/>
+  <line x1="670" y1="249" x2="670" y2="258" stroke="#000000" stroke-width="1.2"/>
+
+  <!-- Bus Drop to Bottom Foundation Modules -->
+  <line x1="190" y1="258" x2="190" y2="272" stroke="#000000" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="550" y1="258" x2="550" y2="272" stroke="#000000" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+  <!-- Row 2: Foundation Modules 700 & 800 -->
+  <!-- Module 700 -->
+  <g transform="translate(25, 274)">
+    <rect x="0" y="0" width="330" height="104" fill="#f1f5f9" stroke="#000000" stroke-width="1.1"/>
+    <text x="165" y="16" text-anchor="middle" font-family="Times New Roman, serif" font-size="8.3" font-weight="bold">700 &ndash; ZERO-TRUST RUNTIME BOUNDARY VALIDATION &amp; CIRCUIT BREAKER</text>
+    <rect x="8" y="24" width="98" height="23" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="57" y="39" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.4">710 Zod Schema</text>
+    <rect x="116" y="24" width="98" height="23" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="165" y="39" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.4">720 Coord. Clamping</text>
+    <rect x="224" y="24" width="98" height="23" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="273" y="39" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.4">730 pH/NPK Bounds</text>
+    <rect x="8" y="55" width="98" height="23" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="57" y="70" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.4">740 MIME Rejector</text>
+    <rect x="116" y="55" width="98" height="23" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="165" y="70" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.4">750 4s Circuit Brk</text>
+    <rect x="224" y="55" width="98" height="23" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="273" y="70" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.4">760 Edge Fallback</text>
+    <text x="165" y="95" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.2" font-style="italic">Enforces Strict Inbound Payload Schemas and Prevents API Cascading Failures</text>
+  </g>
+
+  <!-- Module 800 -->
+  <g transform="translate(385, 274)">
+    <rect x="0" y="0" width="330" height="104" fill="#f1f5f9" stroke="#000000" stroke-width="1.1"/>
+    <text x="165" y="16" text-anchor="middle" font-family="Times New Roman, serif" font-size="8.3" font-weight="bold">800 &ndash; EDGE PERSISTENCE &amp; OFFLINE SYNCHRONIZATION</text>
+    <rect x="8" y="24" width="98" height="23" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="57" y="39" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.4">810 IndexedDB Store</text>
+    <rect x="116" y="24" width="98" height="23" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="165" y="39" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.4">820 Service Worker</text>
+    <rect x="224" y="24" width="98" height="23" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="273" y="39" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.4">830 Offline Rules</text>
+    <rect x="8" y="55" width="98" height="23" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="57" y="70" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.4">840 Delta Queue</text>
+    <rect x="116" y="55" width="98" height="23" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="165" y="70" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.4">850 Sync Resolver</text>
+    <rect x="224" y="55" width="98" height="23" fill="#ffffff" stroke="#333333" stroke-width="0.7" rx="3"/>
+    <text x="273" y="70" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.4">860 Disconnected UI</text>
+    <text x="165" y="95" text-anchor="middle" font-family="Times New Roman, serif" font-size="7.2" font-style="italic">Guarantees Zero-Downtime Field Advisory Execution Across Disconnected Zones</text>
+  </g>
+</svg>
+
+  </div>
+</div>
+
+<!-- ========================================================================= -->
+<!-- PAGE 5: ABSTRACT OF THE INVENTION & CLAIMS (CLAIMS 1 - 3 WITH HEADINGS)   -->
+<!-- ========================================================================= -->
+<div class="patent-page" id="sheet-5">
+  <div class="patent-heading" style="margin-top:0;">ABSTRACT OF THE INVENTION</div>
+  <p>A production-grade, fault-tolerant multimodal artificial intelligence framework (AgroLensAI) and computer-implemented system for precision digital agronomy is disclosed, providing automated phytopathology diagnosis, closed-loop soil chemistry stoichiometry, micro-topographical hydrological modeling, spatial mandi econometrics, and geodesic land surveying. The system continuously captures crop foliage imagery and executes a dual-stage verification pipeline comprising a Gate 1 botanical authenticity filter that rejects non-plant imagery, a Gate 2 pathological lesion classifier cross-verified with national agricultural research standards, and an automated chemical dosage safety limiter that caps knapsack pump spray dilutions to strict toxicological thresholds. A soil chemistry engine parses laboratory test parameters to calculate stoichiometric mineral lime or phosphogypsum amendments for acid or alkali soils while synthesizing split NPK fertigation schedules. A micro-topography engine batches elevation coordinates into 70-point chunks with deterministic trigonometric fallback and computes daily FAO-56 Penman-Monteith crop evapotranspiration. A spatial econometrics engine anchors wholesale mandi auction bids against statutory Minimum Support Prices, adjusting for grain moisture discounts and warehouse storage holding economics. Operating under zero-trust runtime schema validation, the system guarantees 100% offline continuity through embedded local storage and automated circuit-breaker fallbacks.</p>
+
+  <div class="patent-heading">CLAIMS</div>
+  <p style="text-indent:0; font-weight:bold; margin-bottom:4px;">We claim:</p>
+
+  <div class="claim-heading">Claim 1: Dual-Stage Phytopathology Optical Verification and Toxicological Knapsack Dilution Limiter Engine</div>
+  <p class="claim-p">1. A computer-implemented real-time digital agronomy and phytopathology system configured to provide automated clinical crop diagnosis, closed-loop soil chemistry balancing, and edge-resilient agricultural decision support for smallholder producers, the system comprising: an optical acquisition module configured to capture digital image frames of crop foliage and extract spatial geographic telemetry; a dual-stage phytopathological verification module comprising a botanical authenticity gate configured to compute a biological authenticity score and reject non-plant imagery, a pathological lesion classifier configured to identify biotic and abiotic foliar anomalies against agricultural research benchmarks, and an automated chemical dosage safety limiter configured to inspect prescribed active chemical ingredients and enforce a maximum knapsack pump dilution ceiling; a soil chemistry and stoichiometric amendment module configured to ingest quantitative soil test parameters, identify active acidity or alkalinity, calculate stoichiometric mineral lime or gypsum application requirements, and generate a split fertigation schedule; a micro-topographical modeling module configured to batch coordinate arrays, determine surface slope gradients, and compute daily reference crop evapotranspiration; and an edge persistence module configured to store verified agronomic knowledge graphs locally, wherein the system operates continuously across connected cloud and offline edge environments.</p>
+
+  <div class="claim-heading">Claim 2: Closed-Loop Soil Stoichiometric Balancing and Mineral Acidity/Sodicity Neutralization Engine</div>
+  <p class="claim-p">2. The system according to claim 1, wherein the soil chemistry and stoichiometric amendment module is configured to ingest soil test inputs comprising pH, electrical conductivity, available nitrogen, available phosphorus, available potassium, and organic carbon percentage; evaluate whether the soil pH is below six point two, and in response, calculate a stoichiometric quantity of agricultural lime or dolomite required per acre to neutralize exchangeable aluminum and active hydrogen ions prior to planting; evaluate whether the soil pH is above eight point zero, and in response, calculate a stoichiometric quantity of phosphogypsum and leaching water fraction required per acre to displace exchangeable sodium cations from soil colloids; and formulate a balanced crop nutrition schedule that divides commercial fertilizer applications into a basal placement dose, a first vegetative top-dressing dose, and a second flowering or panicle initiation dose, wherein the quantity of nitrogenous fertilizer top-dressed is mathematically reduced by twenty-five to forty percent when soil test available nitrogen is classified in a high fertility range.</p>
+
+  <div class="claim-heading">Claim 3: Chunked Digital Elevation Model Streaming and Topographical Hydro-Evapotranspiration Engine</div>
+  <p class="claim-p">3. The system according to claim 1, wherein the micro-topographical modeling module comprises a coordinate batching controller configured to slice spatial coordinate arrays into discrete chunks of seventy points or fewer to strictly comply with upstream digital elevation model service payload thresholds; and a deterministic elevation fallback engine configured to detect upstream network failures or request timeouts, and in response, automatically synthesize a continuous micro-topographical elevation surface for the coordinate array using trigonometric spatial estimators and latitude-dependent scaling factors, wherein the module subsequently computes surface slope angles, directional aspect vectors, contour lines, and localized hydrological drainage pathways, and wherein the module couples the calculated surface elevation with atmospheric temperature, relative humidity, solar radiation, wind velocity metrics, and crop phenological coefficients to compute daily reference crop evapotranspiration according to the standard FAO-56 Penman-Monteith equation, thereby generating plot-specific irrigation volume, water deficit depth, and pump duration recommendations for agricultural irrigation networks across micro-climatic zones.</p>
+</div>
+
+<!-- ========================================================================= -->
+<!-- PAGE 6: CLAIMS (CLAIMS 4 - 6 WITH HEADINGS) & STATUTORY SIGN-OFF BOX      -->
+<!-- ========================================================================= -->
+<div class="patent-page" id="sheet-6">
+  <div class="patent-heading" style="margin-top:0;">CLAIMS (CONTINUED)</div>
+
+  <div class="claim-heading">Claim 4: Spatial Mandi Econometric Ingestion, Moisture Deduction Protection, and Storage Arbitrage Engine</div>
+  <p class="claim-p">4. The system according to claim 1, further comprising a spatial mandi econometrics module configured to ingest real-time wholesale modal prices for agricultural commodities from regional agricultural produce market committees; anchor the received modal prices against statutory Minimum Support Price benchmarks established by national agricultural cost and pricing commissions; compute an arrival pressure index that characterizes market conditions as a peak harvest glut, normal inflow, lean supply, or tight deficit based on historical commodity arrival calendars; implement a fair average quality discount protection algorithm that compares measured grain moisture and foreign matter percentages against statutory deduction tolerances to flag predatory trader commissions; and execute a warehouse storage economics calculation that compares projected off-season price appreciation against monthly rural warehouse holding tariffs, grain shrinkage rates, insurance fees, transport freight, and financing costs, thereby generating an actionable recommendation indicating whether to execute an immediate sale, staggered market delivery, or warehouse receipt storage.</p>
+
+  <div class="claim-heading">Claim 5: Multipath-Filtered Geodesic Polygon Plot Scouting and Tamper-Evident Insurance Dossier Engine</div>
+  <p class="claim-p">5. The system according to claim 1, further comprising a geodesic polygon plot scouting module configured to capture a continuous stream of geographic coordinate vertices from an integrated satellite positioning receiver while a user traverses the physical perimeter of an agricultural field parcel; execute real-time geodesic filtering using the Haversine formula to eliminate multipath satellite reflection errors, signal bouncing, geometric dilution of precision distortions, and coordinate jitter; compute the exact surface acreage of the enclosed farm plot by executing a closed-loop Shoelace surveyor polygon area calculation over the filtered coordinate vertices; correlate the resulting boundary polygon against official cadastral khasra land registry boundary vectors; and automatically compile a tamper-evident crop insurance dossier comprising the calculated polygon coordinates, verified land area, crop phenological stage, timestamped foliar diagnostic images, surveyor cryptographic signatures, and localized weather risk telemetry, wherein the compiled dossier is formatted for direct submission under statutory agricultural crop insurance frameworks.</p>
+
+  <div class="claim-heading">Claim 6: Zero-Trust Runtime Boundary Validation, Latency-Bounded Circuit-Breaker, and Edge Synchronization Engine</div>
+  <p class="claim-p">6. The system according to claim 1, further comprising a zero-trust runtime boundary validation module configured to intercept all inbound data payloads across application programming interfaces and validate the payloads against strict runtime schemas, wherein coordinate arrays having latitude values outside negative ninety to positive ninety degrees or longitude values outside negative one hundred eighty to positive one hundred eighty degrees are rejected with an explicit HTTP 400 error status, wherein soil inputs having pH values outside three point zero to eleven point zero are rejected with an explicit HTTP 400 error status, and wherein image payloads having disallowed MIME types are rejected with an explicit HTTP 400 error status; and wherein the system incorporates an automated upstream circuit breaker that enforces a four-second latency ceiling on remote artificial intelligence calls, instantly severing delayed connections and invoking local deterministic agronomic engines to guarantee zero-downtime decision support in disconnected agricultural environments.</p>
+
+  <div class="statutory-box">
+    <table style="width:100%; border-collapse:collapse;">
+      <tr>
+        <td style="width:58%; vertical-align:top;">
+          <b>Date:</b> November 01, 2026<br>
+          <b>Place:</b> Bengaluru, Karnataka, India<br>
+          <b>Applicant(s):</b> Suraj S. Rao, Yesh Pavi, Sneha S., Shriraksha<br>
+          <b>Department:</b> CSE (Artificial Intelligence &amp; Machine Learning)<br>
+          <b>Institution:</b> AMC Engineering College, Bengaluru
+        </td>
+        <td style="width:42%; text-align:right; vertical-align:bottom;">
+          __________________________________________<br>
+          <b>Signature of Patent Agent / Applicants</b><br>
+          <i>Indian Patent Application Docket Ref: 202641098762 A</i><br>
+          <i>The Patent Office, Chennai / Intellectual Property India</i>
+        </td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+</body>
+</html>
